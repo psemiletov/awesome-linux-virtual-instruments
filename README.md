@@ -95,6 +95,7 @@ Awesome list of free or freeware (and working!) virtual instrument plugins for L
 [Terrain](https://github.com/aaronaanderson/Terrain) - Wave Terrain Synthesis instrument.
 
 [TX16Wx Software Sampler](https://www.tx16wx.com) - sampler that supports WAV, AIFF, Ogg, FLAC and Yamaha waves; loads Sound fonts, SFZ, Akai and EXS formats.
+[Type Pad](https://hannes-software.com/type-pad/) - free 16-pad drum instrument and sampler with a 16-step sequencer; available as a Linux x86-64 VST3 plugin and standalone app.
 
 ## U-HE
 
